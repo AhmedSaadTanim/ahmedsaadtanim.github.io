@@ -204,6 +204,14 @@ export const projectItems = [
     embedLink: "https://play.google.com/store/apps/details?id=com.PlayNami.MainMemory",
   },
   {
+    title: "Arrival",
+    description:
+      "Arrival is a survival game taking place in the space. It is an infinite scrolling game continuously defending two objects, the player’s spacecraft and the earth",
+    gitLink: "https://github.com/TeamAugmentors/Arrival.git",
+    demoLink: "https://ahmedsaadtanim.itch.io/arrival",
+    embedLink: "https://www.youtube.com/embed/hKz_J2qHpe4?si=u5IWprMg_SKiRIDA",
+  },
+  {
     title: "JobSeeker Web",
     description: "A medium between freelancers and hirers in Bangladesh",
     gitLink: "https://github.com/TeamAugmentors/JobseekerWeb",
@@ -233,14 +241,6 @@ export const projectItems = [
     gitLink: "https://github.com/TeamAugmentors/SD-Project",
     demoLink: "https://www.youtube.com/watch?v=HxwJTcHEUoY",
     embedLink: "https://www.youtube.com/embed/HxwJTcHEUoY?si=kxjO4e8oXJ152wIC",
-  },
-  {
-    title: "Arrival",
-    description:
-      "Arrival is a survival game taking place in the space. It is an infinite scrolling game continuously defending two objects, the player’s spacecraft and the earth",
-    gitLink: "https://github.com/TeamAugmentors/Arrival.git",
-    demoLink: "https://www.youtube.com/watch?v=hKz_J2qHpe4",
-    embedLink: "https://www.youtube.com/embed/hKz_J2qHpe4?si=u5IWprMg_SKiRIDA",
   },
 ];
 
