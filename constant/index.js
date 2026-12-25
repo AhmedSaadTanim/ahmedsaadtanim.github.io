@@ -206,7 +206,7 @@ export const projectItems = [
   {
     title: "Arrival",
     description:
-      "Arrival is a survival game taking place in the space. It is an infinite scrolling game continuously defending two objects, the player’s spacecraft and the earth",
+      "Arrival is a survival game taking place in the space. It is an infinite scrolling game continuously defending two objects, the player’s spacecraft and the earth. The demo contains the revamped version",
     gitLink: "https://github.com/TeamAugmentors/Arrival.git",
     demoLink: "https://ahmedsaadtanim.itch.io/arrival",
     embedLink: "https://www.youtube.com/embed/hKz_J2qHpe4?si=u5IWprMg_SKiRIDA",
