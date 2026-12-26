@@ -14,7 +14,7 @@ const Projects = () => {
           >
             {item.image ? (
               <img
-                className="w-full h-[220px] object-cover"
+                className={`w-full h-[220px] ${item.imageFit ?? "object-cover"}`}
                 src={item.image}
                 alt={item.imageAlt}
               />

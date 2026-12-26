@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 440" width="768" height="440" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="768" height="440" fill="#ffffff"/>
+<text x="28" y="44" font-size="26" font-weight="600" fill="#191919">Training reward (higher is better)</text>
+<line x1="28" y1="80" x2="56" y2="80" stroke="#257de0" stroke-width="5" stroke-linecap="round"/><text x="66" y="88" font-size="23" fill="#191919">Hybrid</text>
+<line x1="170" y1="80" x2="198" y2="80" stroke="#f47230" stroke-width="5" stroke-linecap="round"/><text x="208" y="88" font-size="23" fill="#191919">Imitation</text>
+<line x1="342" y1="80" x2="370" y2="80" stroke="#00b894" stroke-width="5" stroke-linecap="round"/><text x="380" y="88" font-size="23" fill="#191919">Reinforcement</text>
+<line x1="96" y1="165.3" x2="732" y2="165.3" stroke="#a6a6a6" stroke-width="2"/><text x="82" y="172.3" font-size="21" text-anchor="end" fill="#666666">0</text>
+<line x1="96" y1="248" x2="732" y2="248" stroke="#e6e6e6" stroke-width="2"/><text x="82" y="255" font-size="21" text-anchor="end" fill="#666666">−400</text>
+<line x1="96" y1="330.7" x2="732" y2="330.7" stroke="#e6e6e6" stroke-width="2"/><text x="82" y="337.7" font-size="21" text-anchor="end" fill="#666666">−800</text>
+<text x="166.7" y="408" font-size="21" text-anchor="middle" fill="#666666">100k</text>
+<text x="449.3" y="408" font-size="21" text-anchor="middle" fill="#666666">300k</text>
+<text x="732" y="408" font-size="21" text-anchor="end" fill="#666666">500k steps</text>
+<polyline points="96,276.9 166.7,349.1 237.3,315.2 308,232.5 378.7,179.8 449.3,176.7 520,169.9 590.7,162.4 661.3,174.8 732,176.1" fill="none" stroke="#00b894" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="732" cy="176.1" r="7" fill="#00b894" stroke="#ffffff" stroke-width="3"/>
+<polyline points="190.7,372 237.3,242.4 308,195.1 378.7,210.6 449.3,189.7 520,237.7 590.7,183.3 661.3,228 732,190.3" fill="none" stroke="#f47230" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="732" cy="190.3" r="7" fill="#f47230" stroke="#ffffff" stroke-width="3"/>
+<polyline points="96,330.7 166.7,196.1 237.3,274.5 308,224.2 378.7,235.2 449.3,221.8 520,201.3 590.7,154 661.3,150.5 732,144" fill="none" stroke="#257de0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="732" cy="144" r="7" fill="#257de0" stroke="#ffffff" stroke-width="3"/>
+</svg>
