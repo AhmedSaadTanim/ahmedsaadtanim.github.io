@@ -12,15 +12,23 @@ const Projects = () => {
             key={idx}
             className="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden flex flex-col pb-4"
           >
-            <iframe
-              width="100%"
-              height="220px"
-              src={item.embedLink}
-              title="YouTube video player"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
-            ></iframe>
+            {item.image ? (
+              <img
+                className="w-full h-[220px] object-cover"
+                src={item.image}
+                alt={item.imageAlt}
+              />
+            ) : (
+              <iframe
+                width="100%"
+                height="220px"
+                src={item.embedLink}
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+              ></iframe>
+            )}
             <div className="p-5">
               <h5 className="mb-2 text-2xl font-bold tracking-tight text-gray-600">
                 {item.title}
@@ -29,7 +37,10 @@ const Projects = () => {
                 {item.description}
               </p>
             </div>
-            <div className="mt-auto px-4 space-x-2">
+            <div className="mt-auto px-4 flex flex-wrap gap-2">
+              {item.links?.map(({ text, link }) => (
+                <Button key={text} btnText={text} link={link} />
+              ))}
               {item.gitLink && (
                 <Button btnText="Git Link" link={item.gitLink} />
               )}

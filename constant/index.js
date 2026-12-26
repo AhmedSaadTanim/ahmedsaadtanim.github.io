@@ -183,6 +183,21 @@ export const courseCompletedItems = [
 
 export const projectItems = [
   {
+    title: "Arrival (Revamped)",
+    description:
+      "My first game, a 2019 C++ team project, rebuilt solo in Unity with AI speeding up the process. Weightier combat, ten distinct bosses and a new weapon from each one.",
+    image: "/arrival-2026.jpg",
+    imageAlt: "A boss bursts into flames and shockwaves above Earth in Arrival",
+    links: [
+      { text: "Demo", link: "https://ahmedsaadtanim.itch.io/arrival" },
+      {
+        text: "Google Play",
+        link: "https://play.google.com/store/apps/details?id=com.playnami.arrival",
+      },
+      { text: "Original", link: "https://github.com/TeamAugmentors/Arrival" },
+    ],
+  },
+  {
     title: "Hybrid RL & IL for Autonomous Driving in Simulation",
     description: "Evaluation of RL, imitation learning, and hybrid strategies for autonomous driving in Unity-based simulation environments.",
     gitLink: "https://github.com/AhmedSaadTanim/hybrid-rl-il-autonomous-driving",
@@ -202,14 +217,6 @@ export const projectItems = [
     gitLink: "https://github.com/TeamAugmentors/Main-Memory",
     demoLink: "https://play.google.com/store/apps/details?id=com.PlayNami.MainMemory",
     embedLink: "https://play.google.com/store/apps/details?id=com.PlayNami.MainMemory",
-  },
-  {
-    title: "Arrival",
-    description:
-      "Arrival is a survival game taking place in the space. It is an infinite scrolling game continuously defending two objects, the player’s spacecraft and the earth. The demo contains the revamped version",
-    gitLink: "https://github.com/TeamAugmentors/Arrival.git",
-    demoLink: "https://ahmedsaadtanim.itch.io/arrival",
-    embedLink: "https://www.youtube.com/embed/hKz_J2qHpe4?si=u5IWprMg_SKiRIDA",
   },
   {
     title: "JobSeeker Web",

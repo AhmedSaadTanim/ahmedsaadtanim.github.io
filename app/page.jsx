@@ -57,6 +57,19 @@ const Home = () => {
           <ul className="list-disc list-outside pl-5">
             <li className="text-md">
               <div className="inline">
+                <span className="text-red-700">December 26, 2026:</span>{" "}
+                Published the revamped version of my first game, Arrival.{" "}
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.playnami.arrival"
+                  className="text-[#52adc8] font-semibold"
+                  target="_blank"
+                >
+                  Get it on Google Play
+                </a>
+              </div>
+            </li>
+            <li className="text-md">
+              <div className="inline">
                 <span className="text-red-700">April 04, 2026:</span>{" "}
                 {/* <a
                   href=""
